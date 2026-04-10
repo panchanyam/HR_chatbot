@@ -1,0 +1,76 @@
+version: "3.1"
+
+nlu:
+
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - good morning
+    - hey
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+
+- intent: leave_policy
+  examples: |
+    - what is leave policy
+    - tell me leave rules
+    - how many leaves do I get
+
+- intent: leave_balance
+  examples: |
+    - how many leaves do I have
+    - check my leave balance
+    - remaining leaves
+
+- intent: salary_date
+  examples: |
+    - when is salary credited
+    - salary date
+    - when do I get paid
+
+- intent: apply_leave
+  examples: |
+    - how to apply leave
+    - I want leave
+    - apply for leave
+
+- intent: hr_contact
+  examples: |
+    - who is HR
+    - HR contact
+    - how to contact HR
+
+- intent: wfh_policy
+  examples: |
+    - work from home policy
+    - can I work remotely
+    - WFH rules
+
+- intent: holiday_list
+  examples: |
+    - holiday list
+    - company holidays
+    - when is holiday
+
+- intent: resignation
+  examples: |
+    - how to resign
+    - resignation process
+    - I want to resign
+
+- intent: manager_info
+  examples: |
+    - who is my manager
+    - manager details
+    - my reporting manager
+
+- intent: payslip
+  examples: |
+    - when is payslip available
+    - show payslip info
+    - payslip date

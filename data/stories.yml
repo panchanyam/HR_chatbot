@@ -1,0 +1,58 @@
+version: "3.1"
+
+stories:
+
+- story: greet path
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- story: leave policy
+  steps:
+  - intent: leave_policy
+  - action: action_leave_policy
+
+- story: leave balance
+  steps:
+  - intent: leave_balance
+  - action: action_leave_balance
+
+- story: salary date
+  steps:
+  - intent: salary_date
+  - action: action_salary_date
+
+- story: apply leave
+  steps:
+  - intent: apply_leave
+  - action: action_apply_leave
+
+- story: HR contact
+  steps:
+  - intent: hr_contact
+  - action: action_hr_contact
+
+- story: WFH policy
+  steps:
+  - intent: wfh_policy
+  - action: action_wfh_policy
+
+- story: holiday list
+  steps:
+  - intent: holiday_list
+  - action: action_holiday_list
+
+- story: resignation
+  steps:
+  - intent: resignation
+  - action: action_resignation
+
+- story: manager info
+  steps:
+  - intent: manager_info
+  - action: action_manager_info
+
+- story: payslip
+  steps:
+  - intent: payslip
+  - action: action_payslip

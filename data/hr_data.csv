@@ -1,0 +1,11 @@
+﻿id,question,intent,answer
+1,what is leave policy,leave_policy,Employees get 24 paid leaves per year.
+2,how many leaves do I have,leave_balance,You have 12 leaves remaining.
+3,when is salary credited,salary_date,Salary is credited on 28th of every month.
+4,how to apply leave,apply_leave,You can apply leave via HR portal or manager approval.
+5,who is HR contact,hr_contact,You can contact HR at hr@company.com
+6,work from home policy,wfh_policy,Work from home is allowed 2 days per week.
+7,when is holiday list,holiday_list,Holiday list is shared every January.
+8,how to resign,resignation,Submit resignation via HR portal with 30 days notice.
+9,who is my manager,manager_info,Your manager details are in the HR system.
+10,when is payslip available,payslip,Payslip is available on 1st of every month.

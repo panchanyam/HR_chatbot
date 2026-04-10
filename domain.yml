@@ -1,0 +1,34 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - leave_policy
+  - leave_balance
+  - salary_date
+  - apply_leave
+  - hr_contact
+  - wfh_policy
+  - holiday_list
+  - resignation
+  - manager_info
+  - payslip
+
+responses:
+  utter_greet:
+    - text: "Hello! I am your HR assistant."
+
+  utter_goodbye:
+    - text: "Goodbye! Have a great day."
+
+actions:
+  - action_leave_policy
+  - action_leave_balance
+  - action_salary_date
+  - action_apply_leave
+  - action_hr_contact
+  - action_wfh_policy
+  - action_holiday_list
+  - action_resignation
+  - action_manager_info
+  - action_payslip
